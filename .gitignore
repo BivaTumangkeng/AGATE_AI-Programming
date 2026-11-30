@@ -1,0 +1,6 @@
+AGATE_AIProgramming/Library/*
+AGATE_AIProgramming/Logs/*
+AGATE_AIProgramming/Temp/*
+
+AGATE_AIProgramming/.vsconfig
+AGATE_AIProgramming/*.sln
